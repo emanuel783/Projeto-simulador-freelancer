@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador Freelancer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Simulador de Orçamento Freelancer</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Landing Page</h2>
+            <p>R$ 800</p>
+            <button onclick="adicionarServico(800)">Adicionar</button>
+        </div>
+
+        <div class="card">
+            <h2>E-commerce</h2>
+            <p>R$ 2500</p>
+            <button onclick="adicionarServico(2500)">Adicionar</button>
+        </div>
+
+        <div class="card">
+            <h2>Integração de API</h2>
+            <p>R$ 1200</p>
+            <button onclick="adicionarServico(1200)">Adicionar</button>
+        </div>
+
+        <div class="card">
+            <h2>Manutenção Mensal</h2>
+            <p>R$ 300</p>
+            <button onclick="adicionarServico(300)">Adicionar</button>
+        </div>
+
+    </div>
+
+    <h2>Total: R$ <span id="total">0</span></h2>
+
+    <button onclick="limparTotal()">Limpar</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
